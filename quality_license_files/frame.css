@@ -602,6 +602,22 @@
     transition: .6s;
 }
 
+.license_note{
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.certificate-note{
+    margin-top:15px;
+    padding:10px;
+    background:#f5f5f5;
+    border-left:4px solid #005bac;
+    font-size:14px;
+    line-height:1.6;
+    color:#444;
+}
+
 .item_license:hover {
     transform: perspective(500px) rotateX(0) rotateY(0) rotateZ(0);
 }
